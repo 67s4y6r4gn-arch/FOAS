@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-GB" data-route="/">
+<head>
+  <base href="./">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="Friends of All Saints. A church. A community. A shared future. News, stories and events from the Friends.">
+  <title>Friends of All Saints</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=10/index.html">
+  <script src="content-utils.js" defer></script>
+  <script src="site-content.js" defer></script>
+  <script src="app.js?v=10" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="header">
+    <a class="brand" href="index.html" aria-label="Friends of All Saints home"><img id="brand-logo" src="assets/logo.png" alt="" width="72" height="72"><span id="brand-name">Friends of All Saints</span></a>
+    <div class="header-right"><a class="journal-link" href="upcoming-events/index.html">Upcoming Events</a><button id="menu-button" class="menu-button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button></div>
+  </header>
+  <dialog class="menu" id="menu" aria-label="Main navigation">
+    <button class="menu-close" id="menu-close" aria-label="Close menu">Close <span>×</span></button>
+    <p class="eyebrow">Friends of All Saints</p>
+    <nav><a href="index.html">Home</a><a href="about/index.html">About the Friends</a><a href="upcoming-events/index.html">Upcoming Events</a><a href="previous-events/index.html">Previous Events</a><a href="index.html#friends">Become a Friend</a></nav>
+    <p class="menu-foot">A church. A community. A shared future.</p>
+  </dialog>
+  <main id="main"><div class="loading" role="status">Welcome to All Saints…</div></main>
+  <footer class="footer" id="footer"></footer>
+  <noscript><p class="no-script">Please enable JavaScript to view the website and events.</p></noscript>
+</body>
+</html>
